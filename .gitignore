@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# Skill packaging artifact (built on demand, not source)
+*.skill
+
+# Local notes
+NOTES.md
+TODO.md
