@@ -23,12 +23,29 @@ Default thresholds: **line ≥ 80%, branch ≥ 70%**. Iteration budget: **6**. T
 
 ## Installation
 
-Clone into your Claude Code skills directory:
+Clone into your Claude Code skills directory.
+
+**macOS / Linux** (bash/zsh):
 
 ```bash
 git clone https://github.com/superheromeZzh/java-ut-coverage-loop.git \
   ~/.claude/skills/java-ut-coverage-loop
 ```
+
+**Windows** (PowerShell):
+
+```powershell
+git clone https://github.com/superheromeZzh/java-ut-coverage-loop.git `
+  "$env:USERPROFILE\.claude\skills\java-ut-coverage-loop"
+```
+
+**Windows** (cmd.exe):
+
+```cmd
+git clone https://github.com/superheromeZzh/java-ut-coverage-loop.git "%USERPROFILE%\.claude\skills\java-ut-coverage-loop"
+```
+
+If the `%USERPROFILE%\.claude\skills\` directory doesn't exist yet, create it first (`mkdir "%USERPROFILE%\.claude\skills"` on cmd, or `New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills"` on PowerShell).
 
 The skill becomes available immediately to Claude Code. Trigger it by asking things like:
 
